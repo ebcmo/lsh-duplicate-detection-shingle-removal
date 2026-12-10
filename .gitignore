@@ -1,0 +1,14 @@
+# Dataset (provided by the course, not redistributed here; see README)
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
