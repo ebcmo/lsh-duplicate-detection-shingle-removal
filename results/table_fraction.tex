@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering
+\caption{Results of the baselines and the filter levels at about 2\% and 5\% of comparisons (mean over 5 bootstraps); $\mathit{max\_df} = 0.2$ has no setting near 5\% (see the full results on GitHub).}
+\label{tab:fraction}
+\begin{tabular}{llccccc}
+\toprule
+ & & & & & \multicolumn{2}{c}{$F1$} \\
+\cmidrule(lr){6-7}
+Target & Representation & Fraction (\%) & PQ & PC & with rule & without rule \\
+\midrule
+$\approx$2\% & MSMP & 1.4 & 0.0156 & 0.70 & 0.59 & 0.53 \\
+ & MSMP+ & 1.2 & 0.0082 & 0.31 & 0.36 & 0.32 \\
+\cmidrule(lr){2-7}
+ & no filter & 2.3 & 0.0051 & 0.38 & 0.37 & 0.34 \\
+ & 0.5 & 1.6 & 0.0100 & 0.52 & 0.45 & 0.39 \\
+ & 0.2 & 2.2 & 0.0117 & 0.81 & 0.61 & 0.55 \\
+ & 0.1 & 1.4 & 0.0162 & 0.71 & 0.61 & 0.55 \\
+\midrule
+$\approx$5\% & MSMP & 3.1 & 0.0086 & 0.84 & 0.62 & 0.58 \\
+ & MSMP+ & 4.4 & 0.0036 & 0.51 & 0.50 & 0.41 \\
+\cmidrule(lr){2-7}
+ & no filter & 4.2 & 0.0040 & 0.55 & 0.49 & 0.43 \\
+ & 0.5 & 5.6 & 0.0045 & 0.82 & 0.58 & 0.54 \\
+ & 0.1 & 5.5 & 0.0052 & 0.92 & 0.64 & 0.58 \\
+\bottomrule
+\end{tabular}
+\end{table}

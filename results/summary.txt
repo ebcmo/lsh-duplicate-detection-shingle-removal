@@ -1,0 +1,24 @@
+===== data =====
+products: 1624
+products per shop: {'bestbuy.com': 773, 'newegg.com': 668, 'amazon.com': 163, 'thenerds.net': 20}
+distinct modelIDs (unique TVs): 1262
+true duplicate pairs: 399, of which within the same shop: 12
+distinct shingles (k = 3): 3784, average per title: 56.0
+the three most common shingles occur in at least 97% of the titles
+max_df = 0.5: removes 22 shingles, 31% of an average title
+max_df = 0.2: removes 59 shingles, 51% of an average title
+max_df = 0.1: removes 105 shingles, 62% of an average title
+MSMP: 1233 distinct model words, average per product: 4.1, products without model words: 0
+MSMP+: 3388 distinct model words, average per product: 14.6, products without model words: 0
+
+===== failure analysis =====
+failure analysis: first bootstrap, max_df = 0.2, r = 3, same-shop rule, tuned threshold = 0.9, mu = 0.5
+test duplicates: 65, candidate pairs: 3924
+  false negative  not a candidate pair (LSH)               12
+  false negative  rule 2: feature conflict                 1
+  false negative  rule 4: similarity below threshold       12
+  false positive  rule 3: model codes match                12
+  false positive  rule 4: similarity above threshold       2
+  false positives whose modelIDs differ only in notation: 12 of 14
+
+total run time: 2h 06m 16s (5 bootstraps)
